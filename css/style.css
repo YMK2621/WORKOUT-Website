@@ -1,0 +1,493 @@
+/* ※この下は各ページの共通部分※ */
+
+header{
+  border: solid 1px black;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;  
+  background-color: #fff;
+  padding: 20px;
+}
+
+header h1{
+  font-size: 32px;
+  font-weight: bold;
+}
+
+header nav{
+  display: flex;
+  gap: 15px;
+  margin-right: 20px;
+}
+
+header p{
+  font-size: 14px;
+}
+
+header button{
+  padding: 5px;
+  cursor: pointer; 
+  border: 1px solid #333; 
+}
+
+
+/* footer部分、下の青い枠 */
+footer{
+  display: flex;
+  background-color: #333;
+  justify-content: space-between;
+  color: #fff;
+}
+
+.footer-left{
+  font-size: 36px;
+}
+
+.footer-left h1{
+  margin: 30px;
+}
+
+.footer-right p{
+  margin: 5px;
+}
+
+/* TOPページのCSS */
+.hero-Top{
+  text-align: center;
+  border: solid 1px black;
+  width: 1000px;
+  height: 120px;
+  padding: 10px;
+  margin: 15px auto;
+  background-color: #cce0ff;
+}
+
+.hero-Top h2{
+  font-size: 20px;
+}
+
+.hero-Top h3{
+  font-size: 15px;
+}
+
+.hero-Top h1{
+  font-size: 32px;
+  font-weight: bold;
+}
+
+/* ※この上は各ページの共通部分※ */
+
+
+/* ーーーベースの装飾ーーー */
+.hero-machine{
+  background-color: #cce0ff;  
+  width:1000px;
+  height: 600px;
+  padding: 40px 20px 80px;
+  border: solid 2px #333;
+  margin: 15px auto;
+  font-family: sans-serif;
+}
+
+.hero-machine h1{
+  font-size: 32px;
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+/* ーーーデカい画像で細かな画像の転換ーーー */
+.machine-introduction{
+  display: flex;  /* 横並びにする */
+  justify-content: center;   /* 中央寄せ */
+  align-items: flex-start; /* 上端をそろえる */
+  gap: 120px;/* 間の広さを調節できる */
+}
+
+/* 左のでかい画像の親<div>   */
+.machine-image{
+  flex: 1;
+  display: flex;/* justify-content適用のため */
+  justify-content: flex-end;/* メイン画像を親<div>内の一番右に置く */
+}
+
+/* 左のでかい画像のid */
+#main-image{
+  width: 400px;
+  height: 400px;
+  object-fit: cover;
+
+}
+
+
+/* 右の説明文<p>と画像六つの親 */
+.machine-content{
+  flex:1;
+}
+
+/* 右上の説明文 */
+.machine-content p{
+  text-align: center;
+  line-height: 1.8;
+  margin-bottom: 40px;
+}
+
+/* <li><img></li>六つの親 */
+.machine-thumbnails{
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+}
+
+/* 画像を囲む<li>の設定 */
+.placeholder-thumb{
+  width: 140px;
+  height: 140px;
+  overflow: hidden;/* 画像が<li>からはみ出たら隠す */
+  cursor: pointer;/* 画像にカーソルを合わせたら、指マークに変更する */
+  margin-bottom: 10px;/* 上下の画像のくっつきを阻止 */
+}
+
+.placeholder-thumb img{
+  width: 100%;/* 箱の幅に対して100％ */
+  height: 100%;/* 箱の幅に対して100％ */
+  object-fit: cover;/* 要素を拡大・縮小し、縦横比を維持する役割 */
+}
+
+/* ---WORKOUT部の説明レイアウト--- */
+/* WORKOUT部説明のすべての親 */
+.hero-AboutWorkOut{
+  border: solid 1px black;
+  margin: 15px;
+  width: 80%;
+  padding: 50px;
+  margin: 0 auto;
+  background-color: #cce0ff; 
+}
+
+.hero-AboutWorkOut h2{
+  font-size: 32px;
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.hero-AboutWorkOut p{
+  text-align: center;
+}
+
+/* ---Googleマップと利用時間などの説明--- */
+/* place全体の親 */
+.hero-place{
+  border: solid 1px black;
+  margin:15px;
+  background-color: #cce0ff; 
+}
+
+.hero-place h1{
+  font-size: 32px;
+  text-align: center;
+  font-weight: bold;
+  font-family: sans-serif;
+}
+
+/* マップと説明文 */
+.place{
+  padding: 60px 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 80px;
+
+}
+
+
+/* Googleマップのiframeを含んでいるdivクラス */
+.map{
+  border: solid 1px #333;
+}
+
+.Google-map{
+  width: 550px;
+  height: 500px;
+  margin: 20px;
+}
+
+/* placeの右の説明文 */
+.map-About{
+  text-align: center;
+  line-height: 30px;
+
+}
+
+/* TOPページのCSS */
+
+/* WorkOutってなんなの？のcss */
+
+.Explain{
+  text-align: center;
+  border: solid 1px black;
+  width: 600px;
+  height: 230px;
+  margin: 40px auto;
+  padding: 35px;
+  background-color: #cce0ff;
+}
+
+.Explain p{
+  margin-bottom: 10px;
+}
+
+/* タブ1,2,3及び下の説明部分全体を含む要素 */
+.tab-container{
+  width: 100%;
+  max-width: 600px;/* 最大幅を600pxにする */
+  margin: 20px auto;
+}
+
+/* 三つのタブの統括クラス */
+.tab-list{
+  display: flex;
+  border: 2px solid #222;
+}
+
+/* タブごとの個別 */
+.tab-button{
+  flex: 1;/* 親要素の余ったスペースを自動で均等になるように埋めてくれる設定 */
+  padding: 10px;
+  border: none;/* .tab-listのborderとの重複を避けるため */
+  border-right: 1px solid #222; /* タブ同士の区切り線 */
+  background: transparent;/* なぜかwhileを指定した時よりも白くなったため */
+  cursor: pointer;/* タブにカーソルを合わせたとき、カーソルのアイコンを変更する */
+  font-size: 16px;
+}
+
+/* タブ選択時の色変更 */
+.tab-button:hover{
+  background-color: #aaa4a4;
+}
+
+/* 選択されたタブは太字にしておく */
+.tab-button.active{
+  font-weight: bold;
+}
+
+/* 選択されたタブの説明欄 */
+.tab-content{
+  display: none; /* これによりデフォルトでは、すべてのコンテンツは非表示となる */
+  border: 2px solid #222;
+  padding: 30px;
+  background-color: #cce0ff;
+  line-height: 1.9;/* 行間を整える */
+  font-size: 14px;
+}
+
+/* activeクラスがついたコンテンツのみを表示する */
+.tab-content.active{
+  display: block;
+}
+
+.tab-content p{
+  margin-bottom: 20px;
+}
+
+/* WorkOutってなんなの？のcss */
+
+
+/* マシンや器具のcss */
+/* 個々のリストの大本クラス */
+.Toul-list{
+  display: grid;/* グリッドを使い二列にする。 */
+  grid-template-columns: repeat(2,1fr);
+  gap: 30px;/* list同士の間隔を縦横で開ける */
+  margin: 40px auto;
+  max-width: 1000px;
+}
+
+/* 個々のツールリスト */
+.individual-Toul{
+  border: 1px solid #222;
+  background-color: #cce0ff;
+  display: flex;
+  flex-direction: column;
+}
+
+/* マシンや器具の名前 */
+.individual-Toul h2{
+  padding: 15px 10px;
+  text-align: center;
+  font-weight: bold;
+}
+
+/* 写真と説明文を含んだクラス */
+.Toul-content{
+  display: flex;
+  padding: 20px;/* margin:20px;でも変わらない */
+  gap: 20px;
+  flex: 1;/* 余った親要素の枠を均等に分ける */
+}
+
+/* 左側の画像 */
+.Toul-img-box{
+  display: flex;
+  flex: 0 0 40%;/* 親要素に対して、常に４０％の比率を確保する */
+  border: 2px solid #222;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  padding: 0;
+  overflow: hidden;
+}
+
+.Toul-img-box img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* 右側の説明テキスト */
+.Toul-text-box{
+  flex: 1;/* 残り６０％を使用する */
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.Toul-text-box p{
+  margin-bottom: 10px;
+}
+
+/* マシンや器具のcss */
+
+
+/* 利用ルールのcss */
+
+.rule-list{
+  border: 2px solid #222;
+  font-size: 20px;
+  font-weight: bold;
+  text-align: center;
+  max-width: 1000px;
+  margin: 15px auto;
+  background-color: #cce0ff;
+}
+
+.rule-list li{
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+
+/* 利用ルールのcss */
+
+
+/* お問い合わせフォームのCSS */
+
+/* お問い合わせフォームの全体 */
+.contact-section{
+  width: 100%;
+  max-width: 600px;
+  margin: 60px auto;
+  background-color: #cce0ff;
+  border: 2px solid #222;
+  padding: 40px 20px;
+  text-align: center;
+  box-sizing: border-box;/* paddingやmarginなどのすべての要素を含めて、幅を600pxにしてくれる */
+}
+
+/* <h2>お問い合わせフォーム</h2>のやつ */
+.contact-section h2{
+  margin-bottom: 30px;
+  font-size: 20px;
+}
+
+/* 三つの入力フォームの親 */
+.contact-section form{
+  display: flex;
+  flex-direction: column;/* 上から下へ縦に並べる設定 */
+  align-items: center;/* 中央寄せ */
+  gap: 20px;
+}
+
+.contact-section input[type="text"],
+.contact-section input[type="email"],
+.contact-section textarea{
+  width: 80%;
+  max-width: 400px;
+  padding: 15px;
+  font-size: 16px;
+  border: 2px solid #222;
+  box-sizing: border-box;
+}
+
+.contact-section textarea{
+  height: 150px;
+}
+
+/* 送信ボタン */
+.submit-btn{
+  margin-top: 10px;
+  padding: 10px 40px;
+  font-size: 16px;
+  background-color: #fff;
+  border: 1px solid #222;
+  cursor: pointer;
+  box-shadow: 0 4px 0 #222;
+  transition: all 0.1s ease;
+}
+
+.submit-btn:active{
+  transform: translateY(4px);/* 4px分送信ボタンを下げる */
+  box-shadow: 0 0 0 #222;/* 影を消す設定 */
+}
+
+.contact-section p{
+  margin-top: 20px;
+  font-weight: bold;
+  color: #d9534f;
+}
+
+.else-contact{
+  width: 100%;
+  max-width: 600px;
+  margin: 60px auto;
+  background-color: #cce0ff;
+  border: 2px solid #222;
+  padding: 40px 20px;
+}
+
+.else-contact ul{
+  list-style: disc;
+  margin: 20px;
+  font-size: 18px;
+
+}
+
+.else-contact li{
+  margin-bottom: 5px;
+}
+
+
+/* ダークモードにする設定 */
+body.dark-theme{
+  background-color: #333;
+  color: #fff;
+}
+
+body.dark-theme header,
+body.dark-theme footer {
+  background-color: #222;
+  border-color: #fff;
+  color: #fff;
+}
+
+body.dark-theme .hero-Top,
+body.dark-theme .hero-machine,
+body.dark-theme .hero-AboutWorkOut,
+body.dark-theme .hero-place,
+body.dark-theme .Explain,
+body.dark-theme .tab-content,
+body.dark-theme .individual-Toul,
+body.dark-theme .rule-list,
+body.dark-theme .contact-section,
+body.dark-theme .else-contact {
+  background-color: #444; /* 水色部分をダークグレーに */
+  color: #fff;
+  border-color: #fff;
+}
